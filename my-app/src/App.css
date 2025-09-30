@@ -1,0 +1,118 @@
+/* style.css */
+
+/* Global Styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f7f7f7;
+}
+
+/* Cropper Container */
+.cropper-container {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.cropper-container h2 {
+  margin-bottom: 20px;
+}
+
+.cropper-container input[type="file"] {
+  margin-bottom: 20px;
+}
+
+/* Cropped Preview */
+.cropped-preview {
+  margin-top: 20px;
+}
+
+.cropped-preview img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.cropped-preview button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  border: none;
+  background-color: #007BFF;
+  color: #fff;
+  cursor: pointer;
+}
+
+.cropped-preview button:hover {
+  background-color: #0056b3;
+}
+
+/* Image Editor */
+.image-editor {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.image-editor .controls {
+  margin-bottom: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.image-editor .upload-section input[type="file"] {
+  margin-right: 20px;
+}
+
+.image-editor .padding-control {
+  margin: 10px 0;
+}
+
+.image-editor .padding-control label {
+  margin-right: 10px;
+}
+
+.image-editor button {
+  padding: 10px 20px;
+  border: none;
+  background-color: #28a745;
+  color: #fff;
+  cursor: pointer;
+}
+
+.image-editor button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* Image Container for Editor */
+.image-container {
+  position: relative;
+  margin: 0 auto;
+  max-width: 100%;
+  background-color: #eee;
+  overflow: hidden;
+}
+
+.content-image {
+  width: 100%;
+  display: block;
+}
+
+/* Logo Overlay */
+.logo {
+  position: absolute;
+  height: 35px;
+  cursor: grab;
+  user-select: none;
+}
